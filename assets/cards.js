@@ -1,0 +1,28 @@
+// Flashcards: add a line to add a card. topic must match a value in the topic menu in flashcards.html.
+window.CARDS = [
+  {"topic": "word-order", "front": "omdat", "back": "because (verb at the end)"},
+  {"topic": "word-order", "front": "de volgorde", "back": "the order"},
+  {"topic": "infinitives-zouden", "front": "proberen te", "back": "to try to"},
+  {"topic": "infinitives-zouden", "front": "van plan zijn om te", "back": "to plan to"},
+  {"topic": "infinitives-zouden", "front": "hoeven niet te", "back": "to not have to"},
+  {"topic": "relative-clauses", "front": "waarmee", "back": "with which"},
+  {"topic": "relative-clauses", "front": "alles wat", "back": "everything that"},
+  {"topic": "passive", "front": "verkocht worden", "back": "to be sold"},
+  {"topic": "passive", "front": "door", "back": "by (in a passive sentence); through"},
+  {"topic": "past-tenses", "front": "toen", "back": "when (one time in the past); then"},
+  {"topic": "past-tenses", "front": "nadat", "back": "after (verb at the end)"},
+  {"topic": "past-tenses", "front": "vertrekken, vertrok, is vertrokken", "back": "to leave"},
+  {"topic": "past-tenses", "front": "worden, werd, is geworden", "back": "to become"},
+  {"topic": "past-tenses", "front": "sterven, stierf, is gestorven", "back": "to die"},
+  {"topic": "reported-speech", "front": "hoewel", "back": "although (verb at the end)"},
+  {"topic": "reported-speech", "front": "tenzij", "back": "unless (verb at the end)"},
+  {"topic": "reported-speech", "front": "zodra", "back": "as soon as (verb at the end)"},
+  {"topic": "reported-speech", "front": "zich afvragen", "back": "to wonder"},
+  {"topic": "reported-speech", "front": "toch", "back": "still, even so"},
+  {"topic": "reading", "front": "het personage", "back": "the character (in a story)"},
+  {"topic": "reading", "front": "de verteller", "back": "the narrator"},
+  {"topic": "reading", "front": "de betekenis", "back": "the meaning"},
+  {"topic": "reading", "front": "geloofwaardig", "back": "believable"},
+  {"topic": "reading", "front": "volgens mij", "back": "in my opinion, I think"},
+  {"topic": "reading", "front": "zich afspelen", "back": "to take place, to be set (a story)"}
+];
